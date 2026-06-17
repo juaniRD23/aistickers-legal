@@ -14,6 +14,8 @@
       --gold-soft: #ffd24a;
       --text: #e8e8ea;
       --muted: #9aa0a6;
+      --warn-bg: #2a1c10;
+      --warn-border: #6b4a1f;
     }
     * { box-sizing: border-box; }
     body {
@@ -48,6 +50,8 @@
       color: var(--gold-soft);
     }
     p { margin: 10px 0; }
+    ul { margin: 10px 0; padding-left: 22px; }
+    li { margin: 8px 0; }
     a { color: var(--gold-soft); }
     .card {
       background: var(--card);
@@ -55,6 +59,14 @@
       border-radius: 14px;
       padding: 22px 24px;
     }
+    .warn {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin: 18px 0;
+    }
+    .warn h2 { margin-top: 0; color: var(--gold); }
     footer {
       margin-top: 40px;
       padding-top: 20px;
@@ -74,24 +86,57 @@
 
     <div class="card">
       <h1>Términos de Uso</h1>
-      <div class="updated">Última actualización: 16/06/2026</div>
+      <div class="updated">Última actualización: 17/06/2026</div>
 
-      <h2>1. Tolerancia cero al contenido objetable</h2>
-      <p>Al usar la app aceptás NO publicar, enviar por chat ni mostrar contenido ofensivo, abusivo, ilegal, acosador o que infrinja derechos de terceros. No se tolera el comportamiento abusivo hacia otros usuarios.</p>
+      <h2>1. Aceptación de los términos</h2>
+      <p>Al crear una cuenta o usar AIstickers ("la app") aceptás estos Términos de Uso. Si no estás de acuerdo, no uses la app.</p>
 
-      <h2>2. Moderación</h2>
-      <p>Podemos revisar reportes y eliminar contenido y/o suspender cuentas que violen estos términos, normalmente dentro de las 24 horas de recibido un reporte. Cualquier usuario puede reportar o bloquear a otro desde la app.</p>
+      <h2>2. Qué es AIstickers</h2>
+      <p>AIstickers es una app para llevar tu álbum de figuritas, escanearlas con la cámara y conectarte con otros coleccionistas para intercambiar. AIstickers solo conecta personas: no compra, vende ni intermedia en los intercambios.</p>
 
-      <h2>3. Intercambios entre usuarios</h2>
-      <p>La app sólo conecta coleccionistas. Los intercambios se coordinan y realizan entre las personas, bajo su propia responsabilidad. No participamos en las transacciones ni garantizamos su resultado. Cuidá tu seguridad al encontrarte con otra persona.</p>
+      <h2>3. Sin afiliación oficial</h2>
+      <p>AIstickers es un proyecto independiente. No estamos afiliados, asociados, autorizados ni patrocinados por la FIFA, Panini ni ninguna otra entidad oficial. Los nombres de equipos, jugadores y torneos se usan únicamente para identificar las figuritas que coleccionás.</p>
 
-      <h2>4. Cuenta</h2>
-      <p>Sos responsable de tu cuenta y del contenido que publicás. Podés borrar tu cuenta y tus datos en cualquier momento desde <strong>Perfil → Borrar mi cuenta</strong>.</p>
+      <h2>4. Edad mínima</h2>
+      <p>Tenés que tener al menos 13 años para usar la app. Si sos menor de 18, usala con el permiso y la supervisión de tu madre, padre o tutor, especialmente para chatear o coordinar encuentros con otras personas.</p>
 
-      <h2>5. Sin garantías</h2>
-      <p>La app se ofrece "tal cual". Podemos cambiar o discontinuar funciones.</p>
+      <h2>5. Tu cuenta</h2>
+      <p>Sos responsable de mantener segura tu contraseña y de toda la actividad de tu cuenta. Avisanos si detectás un uso no autorizado. Los datos que cargás (nombre de usuario, ciudad, colección) deben ser veraces.</p>
 
-      <h2>Contacto</h2>
+      <h2>6. Tolerancia cero al contenido objetable</h2>
+      <p>Aceptás NO publicar, enviar por chat ni mostrar contenido ofensivo, abusivo, sexual, violento, ilegal, discriminatorio, acosador, spam o que infrinja derechos de terceros. No se tolera ningún comportamiento abusivo hacia otros usuarios.</p>
+
+      <h2>7. Conducta prohibida</h2>
+      <p>No está permitido: hacerte pasar por otra persona; acosar, amenazar o intimidar; pedir datos sensibles a otros usuarios; usar la app para estafar; intentar vulnerar la seguridad de la app o de otros usuarios; usar bots o automatizaciones; ni usar la app para cualquier fin ilegal.</p>
+
+      <h2>8. Moderación y reportes</h2>
+      <p>Cualquier usuario puede reportar o bloquear a otro desde la app. Revisamos los reportes y podemos eliminar contenido y/o suspender o eliminar cuentas que violen estos términos, normalmente dentro de las 24 horas de recibido un reporte, y sin aviso previo.</p>
+
+      <h2>9. Intercambios entre usuarios</h2>
+      <p>La app solo facilita el contacto entre coleccionistas. Los intercambios se acuerdan y realizan exclusivamente entre las personas, bajo su propia responsabilidad. No participamos en las transacciones, no verificamos las figuritas, no garantizamos que la otra persona cumpla ni mediamos en disputas.</p>
+
+      <div class="warn">
+        <h2>10. Encuentros presenciales — IMPORTANTE</h2>
+        <p>Si decidís juntarte en persona con otro usuario para intercambiar figuritas, lo hacés <strong>por tu cuenta y riesgo</strong>. AIstickers <strong>NO se hace responsable de NADA</strong> de lo que pueda ocurrir antes, durante o después de un encuentro coordinado a través de la app, incluyendo —sin limitarse a— robos, estafas, engaños, pérdida o daño de tus figuritas u objetos, lesiones, daños personales o materiales, o cualquier conflicto entre las partes. AIstickers no organiza, no supervisa y no participa en esos encuentros.</p>
+        <p><strong>Recomendaciones de seguridad:</strong> juntate en lugares públicos y concurridos, de día; avisale a alguien de confianza dónde vas a estar; si sos menor de edad, andá acompañado de un adulto responsable; y confiá en tu criterio: si algo te genera dudas, no vayas.</p>
+      </div>
+
+      <h2>11. Sin garantías</h2>
+      <p>La app se ofrece "tal cual" y "según disponibilidad", sin garantías de ningún tipo. No garantizamos que funcione sin errores ni interrupciones, ni que el escáner identifique siempre correctamente las figuritas.</p>
+
+      <h2>12. Limitación de responsabilidad</h2>
+      <p>En la máxima medida permitida por la ley, AIstickers no será responsable por daños indirectos, incidentales o consecuentes derivados del uso de la app, de los intercambios, de los encuentros entre usuarios o del contenido publicado por otros usuarios.</p>
+
+      <h2>13. Suspensión y baja</h2>
+      <p>Podemos suspender o dar de baja tu cuenta si violás estos términos. Vos podés borrar tu cuenta y todos tus datos en cualquier momento desde <strong>Perfil → Borrar mi cuenta</strong>.</p>
+
+      <h2>14. Cambios</h2>
+      <p>Podemos actualizar estos términos o cambiar y discontinuar funciones. Si hacemos cambios importantes, lo reflejaremos en la fecha de "última actualización". El uso continuado implica que los aceptás.</p>
+
+      <h2>15. Ley aplicable</h2>
+      <p>Estos términos se rigen por las leyes de la República Argentina.</p>
+
+      <h2>16. Contacto</h2>
       <p>Consultas: <a href="mailto:gw607953@gmail.com">gw607953@gmail.com</a></p>
     </div>
 
